@@ -9,7 +9,9 @@
       "_framer-originals/**",
       "CLAUDE.md",
       "CLEANUP-REPORT.md",
-      "download-framer-assets.ps1"
+      "download-framer-assets.ps1",
+      "assets/Hamie port/**",
+      "assets/Hamie port.zip"
     ],
     "cleanUrls": true,
     "headers": [

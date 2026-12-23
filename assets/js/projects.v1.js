@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Define tags for each project file
   const projectTagsMap = {
     'fallentear.html': ['motion-trailer', '3d-animation'],
+    'hamieverse.html': ['card-illustrations', 'vis-dev'],
     'neuroscape.html': ['card-illustrations'],
     'blastfront.html': ['motion-trailer'],
     'pacificrim.html': ['3d-animation', '3d-modeling'],
