@@ -23,6 +23,9 @@
 .pj-hero picture{position:absolute;inset:0}
 .pj-hero::after{content:'';position:absolute;inset:-2px;pointer-events:none;
   background:linear-gradient(#0a0a0a 0%,rgba(10,10,10,0) 51.5%,#0a0a0a 100%)}
+/* artwork whose subject touches the top edge: start it below the fixed header and lighten the top fade */
+.pj-hero--clear-nav .pj-hero-bg{top:70px;height:calc(100% - 70px)}
+.pj-hero--clear-nav::after{background:linear-gradient(rgba(10,10,10,.25) 0%,rgba(10,10,10,0) 40%,#0a0a0a 100%)}
 .pj-hero-inner{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:380px 24px 83px}
 .pj-title{display:block;width:300px;height:auto;filter:drop-shadow(rgba(0,0,0,.25) 0 1px 1px)}
 .pj-title-text{font:600 43px/1.2 'Poppins',sans-serif;color:#fff;white-space:pre-wrap}

@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://radmoonstudio.com/uiux">
+<link rel="icon" type="image/png" href="assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+<!-- SEO & Social -->
+<title>UI/UX Design — RadMoon Studios</title>
+<meta name="description" content="RadMoon Studios designs game HUDs, interactive menus, studio websites, product interfaces, and scalable design systems — built with purpose for film, games, and digital brands.">
+<meta property="og:title" content="UI/UX Design — RadMoon Studios">
+<meta property="og:description" content="We design with purpose. Game UI & HUDs, web & product interfaces, and design systems engineered for production by RadMoon Studios.">
+<meta property="og:image" content="https://radmoonstudio.com/logo.png">
+<meta property="og:url" content="https://radmoonstudio.com/uiux">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RadMoon Studios">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UI/UX Design — RadMoon Studios">
+<meta name="twitter:description" content="Game UI & HUDs, web & product design, and design systems by RadMoon Studios.">
+<meta name="twitter:image" content="https://radmoonstudio.com/logo.png">
+
+<!-- Self-hosted Fonts -->
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.v1.css">
+<link rel="stylesheet" href="assets/css/site.v1.css">
+<link rel="stylesheet" href="assets/css/uiux.v1.css?v=3">
+
+<!-- Preconnect for Firestore submission -->
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.gstatic.com">
+
+<script src="assets/js/uiux.v1.js?v=3" defer></script>
+</head>
+<body>
+
+<div class="ui-progress-track" aria-hidden="true">
+  <div class="ui-progress-fill" id="uiProgressFill"></div>
+</div>
+
+<!-- Header -->
+<header class="ui-header" id="uiHeader">
+  <nav class="ui-nav" aria-label="Primary Navigation">
+    <a href="index.html" class="ui-brand" aria-label="RadMoon Studios Home">
+      <img src="assets/img/logo.webp" width="163" height="80" alt="RadMoon Studios">
+    </a>
+
+    <div class="ui-nav-links">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="uiux.html" class="is-active" aria-current="page">UI/UX</a>
+      <a href="#process">Process</a>
+      <a href="#works">Works</a>
+    </div>
+
+    <div class="ui-nav-right">
+      <a href="#contact" class="ui-nav-cta">Start a Project</a>
+      <button type="button" class="ui-menu-toggle" id="uiMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="uiMobileDrawer">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="ui-mobile-drawer" id="uiMobileDrawer">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="uiux.html" class="is-active">UI/UX</a>
+    <a href="#process">Process</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#works">Works</a>
+    <a href="#contact">Start a Project</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="ui-hero" id="hero">
+    <video class="ui-hero-video" id="uiHeroVideo" autoplay muted loop playsinline poster="assets/img/home/neuroscape.jpg" aria-hidden="true" fetchpriority="high">
+      <source src="assets/video/home-hero.mp4" type="video/mp4">
+    </video>
+    <div class="ui-hero-ambient" aria-hidden="true"></div>
+
+    <div class="ui-wrap">
+      <div class="ui-hero-content">
+        <div class="ui-hero-eyebrow">
+          <span class="ui-ember-dot" aria-hidden="true"></span>
+          RadMoon Studios &middot; UI/UX Division
+        </div>
+        <h1 class="ui-hero-title">We Design <span class="accent">with purpose</span></h1>
+        <p class="ui-hero-sub">
+          From tactical game HUDs and character customizers to studio websites and product interfaces — RadMoon Studios crafts UI/UX built for clarity, immersion, and production handoff.
+        </p>
+        <div class="ui-hero-actions">
+          <a href="#contact" class="ui-pill-btn ui-pill-btn--primary">Start a Project</a>
+          <a href="#works" class="ui-pill-btn ui-pill-btn--soft">View Our Works</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ui-hero-badge" aria-label="Studio specialty">
+      <span class="ui-ember-dot" aria-hidden="true"></span>
+      <span>Film &middot; Games &middot; Interfaces</span>
+    </div>
+  </section>
+
+  <!-- OUR PROCESS -->
+  <section class="ui-section" id="process">
+    <div class="ui-wrap">
+      <div class="ui-section-label ui-reveal">
+        <span class="ui-label-text">Our Process</span>
+        <span class="ui-label-meta">Concept &rarr; Engine-Ready</span>
+      </div>
+
+      <div class="ui-cards-grid ui-reveal">
+        <article class="ui-card">
+          <div>
+            <div class="ui-card-top">
+              <div class="ui-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </div>
+              <span class="ui-card-num">01</span>
+            </div>
+            <h2 class="ui-card-title">Discovery &amp; UX Architecture</h2>
+            <p class="ui-card-desc">
+              We audit your player or user journey, platform constraints, and visual world first — mapping clear flows across PC, console, mobile, or web before opening a canvas.
+            </p>
+          </div>
+          <div class="ui-card-tags">
+            <span class="ui-card-tag">UX Flows</span>
+            <span class="ui-card-tag">Research</span>
+          </div>
+        </article>
+
+        <article class="ui-card">
+          <div>
+            <div class="ui-card-top">
+              <div class="ui-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <span class="ui-card-num">02</span>
+            </div>
+            <h2 class="ui-card-title">Wireframes &amp; Prototyping</h2>
+            <p class="ui-card-desc">
+              Interactive prototypes test HUD readability, menu ergonomics, and conversion paths early — aligning art direction, engineering, and gameplay pacing together.
+            </p>
+          </div>
+          <div class="ui-card-tags">
+            <span class="ui-card-tag">Figma</span>
+            <span class="ui-card-tag">Prototypes</span>
+          </div>
+        </article>
+
+        <article class="ui-card">
+          <div>
+            <div class="ui-card-top">
+              <div class="ui-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <span class="ui-card-num">03</span>
+            </div>
+            <h2 class="ui-card-title">UI Polish &amp; Handoff</h2>
+            <p class="ui-card-desc">
+              Every state, icon, hover transition, and responsive breakpoint is packaged into a clean component library ready for Unreal, Unity, or modern frontend codebases.
+            </p>
+          </div>
+          <div class="ui-card-tags">
+            <span class="ui-card-tag">Design Systems</span>
+            <span class="ui-card-tag">Dev-Ready</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH / CAPABILITIES -->
+  <section class="ui-section ui-approach-section" id="capabilities">
+    <div class="ui-wrap">
+      <div class="ui-section-label ui-reveal">
+        <span class="ui-label-text">RadMoon Approach</span>
+        <span class="ui-label-meta">Art &amp; Systems Combined</span>
+      </div>
+
+      <p class="ui-approach-statement ui-reveal">
+        Unlike generalist agencies, <strong>RadMoon Studios</strong> operates inside real film and game production pipelines. We pair <span class="warm">concept artists, 3D specialists, and animators</span> directly with UI/UX designers — so every interface feels native to the world it lives in, holds up at 60fps, and ships on schedule.
+      </p>
+
+      <div class="ui-cards-grid ui-reveal">
+        <article class="ui-card">
+          <div>
+            <div class="ui-card-top">
+              <div class="ui-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                  <line x1="6" y1="12" x2="10" y2="12"></line>
+                  <line x1="8" y1="10" x2="8" y2="14"></line>
+                  <circle cx="16" cy="11" r="1"></circle>
+                  <circle cx="18" cy="13" r="1"></circle>
+                </svg>
+              </div>
+              <span class="ui-card-num">GAME</span>
+            </div>
+            <h2 class="ui-card-title">Game UI &amp; HUD Design</h2>
+            <p class="ui-card-desc">
+              Diegetic HUDs, combat overlays, inventory menus, card frames, character customizers, and lobby screens tailored to your title's art direction.
+            </p>
+          </div>
+          <div class="ui-card-tags">
+            <span class="ui-card-tag">HUDs</span>
+            <span class="ui-card-tag">Menus</span>
+            <span class="ui-card-tag">Card Frames</span>
+          </div>
+        </article>
+
+        <article class="ui-card">
+          <div>
+            <div class="ui-card-top">
+              <div class="ui-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <span class="ui-card-num">WEB</span>
+            </div>
+            <h2 class="ui-card-title">Web &amp; Product Design</h2>
+            <p class="ui-card-desc">
+              Responsive game launch sites, studio portfolios, SaaS dashboards, and interactive landing pages built to turn visitors into players and partners.
+            </p>
+          </div>
+          <div class="ui-card-tags">
+            <span class="ui-card-tag">Landing Pages</span>
+            <span class="ui-card-tag">SaaS</span>
+            <span class="ui-card-tag">Responsive</span>
+          </div>
+        </article>
+
+        <article class="ui-card">
+          <div>
+            <div class="ui-card-top">
+              <div class="ui-card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8-4.9-3.6h6.1z"></path>
+                </svg>
+              </div>
+              <span class="ui-card-num">SYS</span>
+            </div>
+            <h2 class="ui-card-title">Design Systems &amp; Motion</h2>
+            <p class="ui-card-desc">
+              Modular Figma libraries, custom icon sets, micro-interactions, and motion specs that let your in-house team ship new screens effortlessly.
+            </p>
+          </div>
+          <div class="ui-card-tags">
+            <span class="ui-card-tag">Components</span>
+            <span class="ui-card-tag">Iconography</span>
+            <span class="ui-card-tag">Motion</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="ui-studio-strip ui-reveal">
+        <div class="ui-strip-item">
+          <span class="ui-strip-key">Film &amp; Games</span>
+          <span class="ui-strip-val">Studio Heritage</span>
+        </div>
+        <div class="ui-strip-item">
+          <span class="ui-strip-key">2D &middot; 3D &middot; UI</span>
+          <span class="ui-strip-val">Integrated Pipeline</span>
+        </div>
+        <div class="ui-strip-item">
+          <span class="ui-strip-key">Figma &middot; Unreal &middot; Web</span>
+          <span class="ui-strip-val">Production Handoff</span>
+        </div>
+        <div class="ui-strip-item">
+          <span class="ui-strip-key">1 Business Day</span>
+          <span class="ui-strip-val">Brief Response Time</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR WORKS -->
+  <section class="ui-works-section" id="works">
+    <div class="ui-wrap">
+      <div class="ui-works-head ui-reveal">
+        <h2 class="ui-works-title">Our Works</h2>
+        <p class="ui-works-sub">
+          A curated look at worlds, interactive experiences, and visual systems built by RadMoon Studios. Hover any project to preview the artwork, or click through to the full case study.
+        </p>
+      </div>
+
+      <div class="ui-works-filters ui-reveal" id="uiWorksFilters" role="tablist" aria-label="Filter projects">
+        <button type="button" class="ui-filter-btn is-active" data-filter="all">All Works</button>
+        <button type="button" class="ui-filter-btn" data-filter="interactive">Game &amp; Interactive</button>
+        <button type="button" class="ui-filter-btn" data-filter="systems">Visual Systems</button>
+        <button type="button" class="ui-filter-btn" data-filter="motion">Motion &amp; Direction</button>
+      </div>
+
+      <div class="ui-works-list ui-reveal" id="uiWorksList">
+        <a href="hamieverse.html" class="ui-work-row"
+           data-tags="interactive systems"
+           data-title="Hamieverse"
+           data-short-tag="Card Art · Concept"
+           data-preview="assets/img/projects/hamieverse-sm.webp">
+          <div class="ui-work-main">
+            <img class="ui-work-thumb-inline" src="assets/img/projects/hamieverse-sm.webp" width="144" height="100" alt="Hamieverse preview" loading="lazy">
+            <div>
+              <div class="ui-work-name">Hamieverse</div>
+              <div class="ui-work-desc">Collectible card artwork, character visual language, and world framing.</div>
+            </div>
+          </div>
+          <div class="ui-work-role">Card Illustrations &middot; Concept Art</div>
+          <span class="ui-work-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+
+        <a href="fallentear.html" class="ui-work-row"
+           data-tags="interactive motion"
+           data-title="Fallen Tear: The Ascension"
+           data-short-tag="2D Animation · Game"
+           data-preview="assets/img/related/fallentear.webp">
+          <div class="ui-work-main">
+            <img class="ui-work-thumb-inline" src="assets/img/related/fallentear.webp" width="144" height="100" alt="Fallen Tear preview" loading="lazy">
+            <div>
+              <div class="ui-work-name">Fallen Tear: The Ascension</div>
+              <div class="ui-work-desc">2D animated cutscenes and expressive presentation for a flagship indie title.</div>
+            </div>
+          </div>
+          <div class="ui-work-role">2D Animation &middot; Cinematics</div>
+          <span class="ui-work-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+
+        <a href="vflect.html" class="ui-work-row"
+           data-tags="interactive systems"
+           data-title="VFlects"
+           data-short-tag="Customization · 3D"
+           data-preview="assets/img/projects/vflect-sm.webp">
+          <div class="ui-work-main">
+            <img class="ui-work-thumb-inline" src="assets/img/projects/vflect-sm.webp" width="144" height="100" alt="VFlects preview" loading="lazy">
+            <div>
+              <div class="ui-work-name">VFlects</div>
+              <div class="ui-work-desc">Modular character customization assets and cohesive 3D showcase direction.</div>
+            </div>
+          </div>
+          <div class="ui-work-role">Character Customization &middot; 3D</div>
+          <span class="ui-work-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+
+        <a href="neuroscape.html" class="ui-work-row"
+           data-tags="systems interactive"
+           data-title="Neuroscape"
+           data-short-tag="Card Game · Key Art"
+           data-preview="assets/img/projects/neuroscape-sm.webp">
+          <div class="ui-work-main">
+            <img class="ui-work-thumb-inline" src="assets/img/projects/neuroscape-sm.webp" width="144" height="100" alt="Neuroscape preview" loading="lazy">
+            <div>
+              <div class="ui-work-name">Neuroscape</div>
+              <div class="ui-work-desc">Sci-fi card game illustration system balancing silhouette clarity and impact.</div>
+            </div>
+          </div>
+          <div class="ui-work-role">Card Illustrations &middot; Visual ID</div>
+          <span class="ui-work-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+
+        <a href="blastfront.html" class="ui-work-row"
+           data-tags="motion"
+           data-title="BlastFront"
+           data-short-tag="Motion Trailer · UI"
+           data-preview="assets/img/projects/blastfront-sm.webp">
+          <div class="ui-work-main">
+            <img class="ui-work-thumb-inline" src="assets/img/projects/blastfront-sm.webp" width="144" height="100" alt="BlastFront preview" loading="lazy">
+            <div>
+              <div class="ui-work-name">BlastFront</div>
+              <div class="ui-work-desc">High-energy launch trailer graphics, kinetic typography, and game marketing visuals.</div>
+            </div>
+          </div>
+          <div class="ui-work-role">Motion Trailer &middot; Art Direction</div>
+          <span class="ui-work-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+
+        <a href="evermore.html" class="ui-work-row"
+           data-tags="systems motion"
+           data-title="Evermore"
+           data-short-tag="Vis Dev · 3D Assets"
+           data-preview="assets/img/projects/evermore-sm.webp">
+          <div class="ui-work-main">
+            <img class="ui-work-thumb-inline" src="assets/img/projects/evermore-sm.webp" width="144" height="100" alt="Evermore preview" loading="lazy">
+            <div>
+              <div class="ui-work-name">Evermore</div>
+              <div class="ui-work-desc">Cohesive environment storytelling, visual development, and production 3D assets.</div>
+            </div>
+          </div>
+          <div class="ui-work-role">Vis Dev &middot; 3D Assets</div>
+          <span class="ui-work-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
+      <div class="ui-works-footer ui-reveal">
+        <a href="projects.html" class="ui-pill-btn ui-pill-btn--soft">Explore Full RadMoon Portfolio &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Floating Hover Preview Card for Desktop Works List -->
+<div class="ui-hover-preview" id="uiHoverPreview" aria-hidden="true">
+  <img id="uiHoverPreviewImg" src="assets/img/projects/hamieverse-sm.webp" alt="">
+  <div class="ui-hover-preview-cap">
+    <span id="uiHoverPreviewTitle">Hamieverse</span>
+    <span id="uiHoverPreviewTag">Card Art</span>
+  </div>
+</div>
+
+<!-- Standard RadMoon Contact Section (matches index.html & project pages) -->
+<section class="rm-contact-section" id="contact">
+  <div class="rm-wrap">
+    <div class="rm-brief">
+      <div class="rm-brief-copy">
+        <div class="rm-eyebrow"><span class="rm-arrow-mark">↙</span>New quest</div>
+        <h2 class="rm-section-title">Send Us<br>The Brief</h2>
+        <p>Tell us what you're building and where you're stuck — a single hero asset, a game UI/UX overhaul, or a full production pipeline. We'll reply with next steps within one business day.</p>
+        <div class="rm-brief-meta">
+          <a href="https://www.linkedin.com/company/radmoonstudios" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <span>Outsourcing Art &amp; Game Studio</span>
+        </div>
+      </div>
+      <form class="rm-form" id="briefForm">
+        <div class="rm-field-row">
+          <div class="rm-field">
+            <label for="c_name">Name</label>
+            <input id="c_name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="rm-field">
+            <label for="c_email">Email</label>
+            <input id="c_email" type="email" placeholder="you@studio.com" required>
+          </div>
+        </div>
+        <div class="rm-field">
+          <label for="c_project">Project type</label>
+          <select id="c_project">
+            <option>UI/UX &amp; Game HUD</option>
+            <option>Concept Art</option>
+            <option>3D Characters / Props</option>
+            <option>Rigging</option>
+            <option>Animation</option>
+            <option>Full pipeline</option>
+          </select>
+        </div>
+        <div class="rm-field">
+          <label for="c_message">Tell us about it</label>
+          <textarea id="c_message" rows="4" placeholder="What are you building, and what's the timeline?" required></textarea>
+        </div>
+        <button type="submit" class="rm-submit-btn">▶ Submit Quest</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Standard RadMoon Footer (matches index.html & project pages) -->
+<footer class="rm-global-footer">
+  <div class="rm-wrap rm-footer-inner">
+    <a href="index.html" class="rm-footer-brand" aria-label="RadMoon Studios Home"><img src="assets/img/logo.webp" width="163" height="80" alt="RadMoon Studios" class="rm-footer-logo"></a>
+    <div class="rm-footer-links">
+      <a href="index.html#work">Work</a>
+      <a href="projects.html">Projects</a>
+      <a href="uiux.html">UI/UX</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#about-us">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+    <div class="rm-footer-social">
+      <a href="https://www.linkedin.com/company/radmoonstudios" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+    </div>
+  </div>
+  <div class="rm-wrap">
+    <div class="rm-footer-copy">2026 // © RadMoon Studios. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Firebase Firestore + FormSubmit Integration (matches index.html) -->
+<script type="module">
+  import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+  import { getFirestore, collection, addDoc, serverTimestamp }
+    from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDd6U2gjOGI7-HkokvMPT-xr9ZBLTJaDgM",
+    authDomain: "radmoon-ce459.firebaseapp.com",
+    projectId: "radmoon-ce459",
+    storageBucket: "radmoon-ce459.firebasestorage.app",
+    messagingSenderId: "101379633664",
+    appId: "1:101379633664:web:fbbe8623a18505f4535ee5"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db  = getFirestore(app);
+
+  const OWNER_EMAIL = 'ahsansiddique989@gmail.com';
+  const form      = document.getElementById('briefForm');
+  const submitBtn = form ? form.querySelector('.rm-submit-btn') : null;
+
+  if (form && submitBtn) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const name    = document.getElementById('c_name').value.trim();
+      const email   = document.getElementById('c_email').value.trim();
+      const project = document.getElementById('c_project').value;
+      const message = document.getElementById('c_message').value.trim();
+
+      if (!name || !email || !message) return;
+
+      submitBtn.textContent = 'Sending…';
+      submitBtn.disabled    = true;
+
+      try {
+        const emailPromise = fetch(`https://formsubmit.co/ajax/${OWNER_EMAIL}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            'Name': name,
+            'Client Email': email,
+            'Project Type': project,
+            'Page Source': 'UI/UX Page (/uiux)',
+            'Message': message,
+            '_subject': `New RadMoon Quest Brief from ${name}`,
+            '_template': 'table',
+            '_captcha': 'false'
+          })
+        }).then(r => r.json().catch(() => null));
+
+        const firestorePromise = addDoc(collection(db, 'briefs'), {
+          name,
+          email,
+          project,
+          message,
+          source: 'uiux',
+          submittedAt: serverTimestamp()
+        });
+
+        const [emailResult] = await Promise.allSettled([emailPromise, firestorePromise]);
+
+        if (emailResult.status === 'fulfilled' && emailResult.value) {
+          const data = emailResult.value;
+          if (data.success === 'false' || data.success === false) {
+            console.warn('FormSubmit notice:', data.message);
+          }
+        }
+
+        submitBtn.textContent = '✓ Quest Sent!';
+        form.reset();
+        setTimeout(() => {
+          submitBtn.textContent = '▶ Submit Quest';
+          submitBtn.disabled = false;
+        }, 3000);
+      } catch (err) {
+        console.error('Submission error:', err);
+        submitBtn.textContent = '▶ Submit Quest';
+        submitBtn.disabled    = false;
+        alert('Something went wrong. Please try again.');
+      }
+    });
+  }
+</script>
+
+</body>
+</html>

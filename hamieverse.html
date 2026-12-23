@@ -25,8 +25,10 @@
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.v1.css">
-<link rel="stylesheet" href="assets/css/project.v1.css">
+<link rel="stylesheet" href="assets/css/project.v1.css?v=2">
 <script src="assets/js/site.v1.js?v=2" defer></script>
+<link rel="stylesheet" href="assets/css/nav.v1.css">
+<script src="assets/js/nav.v1.js" defer></script>
 </head>
 <body>
 
@@ -37,6 +39,7 @@
     </a>
     <nav class="rm-navlinks">
       <a href="projects.html">Projects</a>
+      <a href="uiux.html">UI/UX</a>
       <a href="index.html#services">Services</a>
       <a href="index.html#about-us">About</a>
       <!-- <a href="index.html#team">Team</a> -->
@@ -46,11 +49,11 @@
 </header>
 
 <main class="pj-main">
-  <section class="pj-hero" aria-label="Hamieverse">
-    <img class="pj-hero-bg" style="--pos:50% 25%" src="assets/img/hamie/vs-hamie-lineart-1.webp" srcset="assets/img/hamie/vs-hamie-lineart-1-sm.webp 960w, assets/img/hamie/vs-hamie-lineart-1.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Hamieverse key art" fetchpriority="high">
+  <section class="pj-hero pj-hero--clear-nav" aria-label="Hamieverse">
+    <img class="pj-hero-bg" style="--pos:50% 0;--pos-p:66% 0" src="assets/img/hamie/vs-hamie-lineart-1.webp" srcset="assets/img/hamie/vs-hamie-lineart-1-sm.webp 960w, assets/img/hamie/vs-hamie-lineart-1.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Hamieverse key art" fetchpriority="high">
     <div class="pj-hero-inner">
       <h1 class="pj-title-text">HAMIEVERSE</h1>
-      <p class="pj-tags-text">CARD ILLUSTRATIONS     CONCEPT ART     CHARACTER DESIGN</p>
+      <ul class="pj-tags"><li>CARD ILLUSTRATIONS</li><li>CONCEPT ART</li><li>CHARACTER DESIGN</li></ul>
     </div>
   </section>
 
@@ -212,6 +215,7 @@
     <div class="rm-footer-links">
       <a href="index.html#work">Work</a>
       <a href="projects.html">Projects</a>
+      <a href="uiux.html">UI/UX</a>
       <a href="index.html#services">Services</a>
       <a href="index.html#about-us">About Us</a>
       <!-- <a href="index.html#team">Team</a> -->

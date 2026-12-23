@@ -1,0 +1,37 @@
+/* RadMoon Studios — phone/tablet menu (button + drawer built by nav.v1.js).
+   Used on every page except uiux.html, which has its own drawer. */
+.rmx-toggle,.rmx-drawer{display:none}
+
+@media (max-width:860px){
+  .rm-navlinks{display:none !important}
+  .rm-nav-inner{padding:14px 20px !important}
+  .rm-navcta,.navcta{margin-left:auto !important;white-space:nowrap}
+
+  .rmx-toggle{
+    display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+    flex-shrink:0;width:44px;height:44px;margin:-3px 0 -3px 12px;padding:0;
+    border:1px solid rgba(255,255,255,.22);border-radius:4px;background:rgba(255,255,255,.04);
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+  }
+  .rmx-toggle span{display:block;width:18px;height:2px;background:#efece4;transition:transform .25s ease}
+  .rmx-toggle[aria-expanded="true"] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+  .rmx-toggle[aria-expanded="true"] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+
+  .rmx-drawer.is-open{
+    display:block;position:absolute;top:100%;left:0;right:0;
+    max-height:calc(100vh - 70px);overflow-y:auto;padding:6px 20px 18px;
+    background:#0a0a0a;border-bottom:1px solid rgba(255,255,255,.12);
+    box-shadow:0 24px 40px rgba(0,0,0,.6);
+  }
+  .rmx-drawer a{
+    display:block;padding:15px 4px;border-bottom:1px solid rgba(255,255,255,.08);
+    font:700 13px/1.4 'Space Mono',monospace;letter-spacing:.08em;text-transform:uppercase;
+    color:#efece4;text-decoration:none;
+  }
+  .rmx-drawer a:last-child{border-bottom:0;color:#ff5c4d}
+}
+/* Narrow phones: logo + menu button only; "Start a project" stays in the drawer */
+@media (max-width:400px){
+  .rmx-ready .rm-navcta,.rmx-ready .navcta{display:none !important}
+  .rmx-toggle{margin-left:auto}
+}
